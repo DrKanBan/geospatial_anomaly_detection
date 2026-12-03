@@ -1,0 +1,13 @@
+# Deforestation Detection Pipeline
+# Install:  pip install -r requirements.txt
+
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-image>=0.21.0
+Pillow>=10.0.0
+matplotlib>=3.7.0
+plotly>=5.15.0
+streamlit>=1.28.0
+kaggle>=1.5.16
+anthropic>=0.25.0

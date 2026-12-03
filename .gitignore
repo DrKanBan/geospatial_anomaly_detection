@@ -1,0 +1,13 @@
+# Dataset (download from Kaggle - see README.txt)
+data/
+
+# Generated results
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+kaggle.json
